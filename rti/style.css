@@ -131,6 +131,7 @@ h1 {
 .authors a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .authors sup, .affil sup { font-size: 11px; vertical-align: super; color: var(--accent); }
 .affil   { font-family: var(--mono); font-size: 14.5px; line-height: 1.65; color: var(--ink-2); }
+.venue   { font-family: var(--mono); font-size: 15px; font-weight: 700; letter-spacing: 0.08em; color: var(--accent); margin-top: 10px; }
 
 .btnrow { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 8px; }
 .btn {
